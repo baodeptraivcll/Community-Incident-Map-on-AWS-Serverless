@@ -26,7 +26,7 @@ pre: ""
 
 &emsp; **Major:** Artificial Intelligence (AI)
 
-&emsp; **Class:** FCAJ - FPT_Season 4
+&emsp; **Class:** FCAJ - FPT-Season 4
 
 &emsp; **Internship company:** AWS
 

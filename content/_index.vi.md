@@ -26,7 +26,7 @@ pre: ""
 
 &emsp; **Chuyên ngành:** Trí tuệ nhân tạo (AI)
 
-&emsp; **Lớp:** FCAJ - FPT_Season 4
+&emsp; **Lớp:** FCAJ - FPT-Season 4
 
 &emsp; **Công ty thực tập:** AWS
 
