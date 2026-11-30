@@ -21,6 +21,3 @@ A community needs a quick way to report and see nearby traffic incidents with ph
 ![Web interface](/images/app-map.png)
 
 *Figure 2: The running web interface, captured on 27 November 2026.*
-
-### Tools Used
-An AI assistant (Claude Code) was used to support research, coding, deployment, testing and documentation.

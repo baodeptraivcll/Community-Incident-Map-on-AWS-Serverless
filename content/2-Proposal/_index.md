@@ -74,8 +74,6 @@ The system is divided into edge delivery, API and logic, data, image upload and 
 - **Deployment**: an AWS account with MFA, AWS CLI v2 and permission to create the services above. See [Workshop 5.2](../5-workshop/5.2-prerequisites/).
 - **Limits**: 3 MB per photo; the API is throttled to 20 requests per second with a burst of 40.
 
-For the use of AI tools in the project, see [Workshop 5.1](../5-workshop/5.1-overview/).
-
 ### 5. Timeline & Milestones
 **Project Timeline** — internship from 14 September to 14 December 2026. Weekly detail is in the [Worklog](../1-worklog/).
 

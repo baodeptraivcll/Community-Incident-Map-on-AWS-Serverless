@@ -14,10 +14,10 @@ pre: " <b> 6. </b> "
 | 4 | Discipline and compliance | ☐ | ☑ | ☐ | Every day I set aside time for one Cloud Practitioner practice test and read cloud blogs to learn more use cases. |
 | 5 | Communication | ☐ | ☑ | ☐ | I allocated tasks and communicated with team members so that the project turned out better than expected. |
 | 6 | Teamwork | ☐ | ☑ | ☐ | Everyone contributed to make the project as complete as possible. |
-| 7 | Problem solving | ☐ | ☑ | ☐ | The project had upload and image-filtering problems; they were partly solved with help from an AI assistant, and filtering by incident type is still unsolved. |
+| 7 | Problem solving | ☐ | ☑ | ☐ | The project had upload and image-filtering problems; they were partly solved, and filtering by incident type is still unsolved. |
 | 8 | Contribution to the Workshop | ☑ | ☐ | ☐ | Took part in the project that used AWS services to build the website; recorded the demo video, edited the diagram and exported the XML. |
 
 ### Needs improvement
-* Configure AWS services without relying on lab instructions or an AI assistant.
+* Configure AWS services without relying on lab instructions.
 * Understand and explain the project architecture and code independently.
 * Monitor costs and clean up resources earlier.

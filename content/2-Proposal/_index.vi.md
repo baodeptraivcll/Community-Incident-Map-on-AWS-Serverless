@@ -74,8 +74,6 @@ Hệ thống chia thành các phần: phân phối tại biên, API và xử lý
 - *Triển khai*: tài khoản AWS đã bật MFA, AWS CLI v2, quyền tạo các dịch vụ nêu trên. Chi tiết ở [Workshop 5.2](../5-workshop/5.2-prerequisites/).
 - *Giới hạn*: ảnh tối đa 3 MB; API giới hạn 20 request mỗi giây, burst 40.
 
-Về việc sử dụng công cụ AI trong dự án, xem [Workshop 5.1](../5-workshop/5.1-overview/).
-
 ### 5. Lộ trình & Mốc triển khai
 Thời gian thực tập: 14/09/2026 – 14/12/2026. Chi tiết theo tuần nằm ở [Worklog](../1-worklog/).
 

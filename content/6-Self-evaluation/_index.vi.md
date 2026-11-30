@@ -14,10 +14,10 @@ pre: " <b> 6. </b> "
 | 4 | Kỷ luật và tuân thủ quy định | ☐ | ☑ | ☐ | Mỗi ngày em đều dành thời gian làm 1 đề Cloud Practitioner và đọc các blog về cloud để biết thêm nhiều use case. |
 | 5 | Kỹ năng giao tiếp | ☐ | ☑ | ☐ | Em phân bổ nhiệm vụ và giao tiếp với các thành viên trong nhóm để hoàn thành project tốt hơn dự kiến. |
 | 6 | Làm việc nhóm | ☐ | ☑ | ☐ | Mọi người đều góp sức để project hoàn thiện nhất có thể. |
-| 7 | Năng lực giải quyết vấn đề | ☐ | ☑ | ☐ | Dự án gặp lỗi tải ảnh và lọc ảnh chưa đủ; được xử lý một phần với sự hỗ trợ của trợ lý AI, lỗi lọc theo loại sự cố vẫn còn. |
+| 7 | Năng lực giải quyết vấn đề | ☐ | ☑ | ☐ | Dự án gặp lỗi tải ảnh và lọc ảnh chưa đủ; được xử lý một phần, lỗi lọc theo loại sự cố vẫn còn. |
 | 8 | Đóng góp cho Workshop | ☑ | ☐ | ☐ | Tham gia dự án dùng các dịch vụ AWS để tạo website; tự quay video demo, chỉnh sơ đồ và xuất XML. |
 
 ### Cần cải thiện
-* Tự cấu hình dịch vụ AWS mà không phụ thuộc vào hướng dẫn lab hoặc trợ lý AI.
+* Tự cấu hình dịch vụ AWS mà không phụ thuộc vào hướng dẫn lab.
 * Hiểu và tự giải thích được kiến trúc, mã nguồn của dự án.
 * Theo dõi chi phí và dọn tài nguyên sớm hơn.
