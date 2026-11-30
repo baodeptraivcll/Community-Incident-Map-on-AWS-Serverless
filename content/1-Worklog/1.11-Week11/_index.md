@@ -24,7 +24,7 @@ pre: " <b> 1.11. </b> "
 | Fri | **LAB: AWS STEP FUNCTIONS**<br>- Understand workflow orchestration.<br>- Explore state machine definitions.<br>- Integrate AWS service operations.<br>- Execute application workflows.<br>- Review workflow execution results. | 27/11/2026 | 27/11/2026 | [FCJ Lab 000047](https://000047.awsfcaj.com/) |
 | Fri | **Additional project work: Serverless Traffic Incident Reporting Map**<br>- Design and refine the AWS architecture.<br>- Develop the map frontend and five Lambda functions.<br>- Integrate image uploads, moderation, voting and incident expiration.<br>- Deploy and test the prototype on AWS.<br>- Document defects, fixes and remaining limitations. | 27/11/2026 | 27/11/2026 | [Workshop](../../5-workshop/) |
 
-The project date records the documented AWS testing milestone, not the start of all development. It overlaps an existing working day and does not increase the total. For the use of AI tools in the project, see [Workshop 5.1](../../5-workshop/5.1-overview/).
+
 
 ### Week 11 achievements
 * Learned to distinguish queued message processing with SQS from notification distribution with SNS.

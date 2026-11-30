@@ -23,4 +23,4 @@ A community needs a quick way to report and see nearby traffic incidents with ph
 *Figure 2: The running web interface, captured on 27 November 2026.*
 
 ### Tools Used
-An AI assistant (Claude Code) was used to write the code, run AWS CLI commands during deployment and testing, and draft the documentation. The student recorded the demo video, edited the architecture diagram and exported the XML file.
+An AI assistant (Claude Code) was used to support research, coding, deployment, testing and documentation.

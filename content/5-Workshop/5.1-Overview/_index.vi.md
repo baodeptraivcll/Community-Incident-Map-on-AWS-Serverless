@@ -23,4 +23,4 @@ Cần một cách nhanh để cộng đồng báo và xem sự cố giao thông 
 *Hình 2: Giao diện web đang chạy, chụp ngày 27/11/2026.*
 
 ### Công cụ hỗ trợ
-Dự án có sử dụng trợ lý AI (Claude Code) để hỗ trợ trong quá trình tìm hiểu, nghiên cứu và tham khảo để làm project
+Dự án có sử dụng trợ lý AI (Claude Code) để hỗ trợ tìm hiểu, viết mã, triển khai, kiểm thử và soạn tài liệu.
