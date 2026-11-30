@@ -1,0 +1,32 @@
+# Địa chỉ website
+baseURL = "https://baodeptraivcll.github.io/"
+relativeURLs = false
+canonifyURLs = true
+# Phải là "en": file không có đuôi ngôn ngữ (_index.md) là tiếng Anh. Tiếng Việt nằm ở /vi/
+defaultContentLanguage = "en"
+theme = "hugo-theme-learn"
+
+[outputs]
+home = [ "HTML", "RSS", "JSON"]
+
+[params]
+  themeVariant = "workshop"
+  editURL = ""
+  description = "Community incident map on AWS Serverless"
+  author = ""
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  disableNextPrev = false
+
+[Languages.vi]
+title = "Báo cáo thực tập"
+weight = 1
+languageName = "Tiếng Việt"
+
+[Languages.en]
+title = "Internship Report"
+weight = 2
+languageName = "English"
+
+[markup.goldmark.renderer]
+unsafe = true
