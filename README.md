@@ -1,43 +1,23 @@
-# Báo cáo thực tập: Bản đồ sự cố cộng đồng trên AWS Serverless
+# Bản đồ sự cố cộng đồng trên AWS Serverless
 
-Website Hugo song ngữ, dùng giao diện của [fcj-workshop-template](https://github.com/thienluhoan/fcj-workshop-template).
-Nội dung dự án được viết mới, không dùng chữ hay ảnh minh hoạ của workshop mẫu.
+Website giúp mọi người báo và xem các sự cố giao thông quanh mình như ngập nước, kẹt xe, tai nạn hay đường hỏng. Người dùng gửi báo cáo kèm ảnh và vị trí, người khác xem trên bản đồ rồi bình chọn sự cố "Vẫn còn" hay "Đã hết".
 
-`*.vi.md` là tiếng Việt, `*.md` là tiếng Anh.
+## Chức năng chính
 
-## Việc cần làm trước khi nộp
-- [ ] Thông tin sinh viên (trang chủ, cả 2 ngôn ngữ)
-- [ ] Worklog: đã đưa nội dung của bạn vào. Đối chiếu với việc đã làm thật; cập nhật tuần 12 (chưa diễn ra khi soạn)
-- [ ] Sửa link `000200` (không truy cập được) và `000101` (bài AWS Service Screener, không khớp tên lab); sửa cả trong file LaTeX
-- [ ] Tự viết 3 blog, đăng lên AWS Study Group, dán link (hiện chỉ có dàn ý)
-- [ ] Tối thiểu 3 sự kiện, có ảnh check-in rõ mặt
-- [ ] Tự đánh giá, chia sẻ và góp ý
-- [ ] Timeline thực tế trong Proposal (mục 5)
-- [x] Dự toán trên AWS Pricing Calculator: đã có link và ảnh (link hết hạn sau 1 năm). Còn phải xác nhận giá ReverseGeocode có lưu kết quả ở Singapore; chưa tính CloudFront, SNS, EventBridge Scheduler
-- [x] Ảnh AWS Console: 24 ảnh trong `static/images/console` (đã cắt và che). Chưa có: điều kiện đường dẫn của `rate-reports`, chi tiết luật lifecycle
-- [x] Video demo
-- [ ] Phần "Công cụ hỗ trợ" trong Workshop 5.1: ghi đúng phần bạn tự làm
-- [ ] Tự vẽ lại hoặc rà soát sơ đồ kiến trúc, xuất file `.xml` (draw.io) để nộp cho nhóm
-- [ ] File summary `.md` của nhóm trên FCAJ Submission
-- [ ] Đổi `baseURL` trong `config.toml`
-- [ ] Xoá các khung "CẦN BẠN TỰ ĐIỀN"
+- Gửi báo cáo kèm ảnh, lấy vị trí bằng GPS hoặc chạm trên bản đồ.
+- Kiểm duyệt ảnh tự động, chỉ hiển thị báo cáo đã được duyệt.
+- Bình chọn, mỗi địa chỉ IP một lần cho mỗi sự cố.
+- Báo cáo tự hết hạn sau 24 giờ.
 
-## Chưa được kiểm chứng
-- `static/attachments/scripts/deploy.mjs` mới chạy giả lập (`DRY_RUN=1`), chưa chạy lại trên tài khoản AWS trống.
-- `static/attachments/iam/deployer-policy.json` được suy ra từ script, chưa thử; không có quyền xoá.
-- Các bước Console chưa được làm thử.
+## Công nghệ
 
-## Sơ đồ cần rà soát
-- Chưa vẽ đường CloudWatch alarm → SNS.
-- "Users" bên phải thực tế là người kiểm duyệt nhận email.
-- AWS Budgets của bản demo là cảnh báo đã có sẵn trong tài khoản.
+Amazon S3, CloudFront, AWS WAF, API Gateway, Lambda, DynamoDB, Rekognition, Amazon Location Service, EventBridge Scheduler, SNS và CloudWatch.
 
-## Bảo mật
-`static/attachments/frontend/config.js` để trống API key. Đừng chép đè bằng `frontend/config.js` ở thư mục dự án.
+## Báo cáo
 
-## Xem thử
-Cần Hugo Extended 0.134.3 (cùng bản với workflow GitHub). Đã build và kiểm tra trên máy ngày 28/11/2026. Giữ `defaultContentLanguage = "en"`; tiếng Việt ở `/vi/`.
+Repo này là mã nguồn trang báo cáo thực tập của dự án, nhóm DongCamCongKho.
 
-```powershell
-hugo server
-```
+- [Xem báo cáo (tiếng Việt)](https://baodeptraivcll.github.io/Community-Incident-Map-on-AWS-Serverless/vi/)
+- [View the report (English)](https://baodeptraivcll.github.io/Community-Incident-Map-on-AWS-Serverless/)
+
+Trang được dựng bằng Hugo, dùng giao diện của [fcj-workshop-template](https://github.com/thienluhoan/fcj-workshop-template). Để xem trên máy, cài Hugo Extended 0.134.3 rồi chạy `hugo server`.
