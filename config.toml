@@ -1,5 +1,5 @@
 # Địa chỉ website
-baseURL = "https://baodeptraivcll.github.io/"
+baseURL = "https://baodeptraivcll.github.io/Community-Incident-Map-on-AWS-Serverless/"
 relativeURLs = false
 canonifyURLs = true
 # Phải là "en": file không có đuôi ngôn ngữ (_index.md) là tiếng Anh. Tiếng Việt nằm ở /vi/
