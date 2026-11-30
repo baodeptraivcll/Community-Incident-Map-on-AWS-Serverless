@@ -11,6 +11,7 @@ pre: ""
 ### Student information
 
 <img src="/images/avatar.jpg" alt="Profile picture" class="inline" width="180">
+
 &emsp; **Full name:** Lê Đức Gia Bảo
 
 &emsp; **Student ID:** SE203495

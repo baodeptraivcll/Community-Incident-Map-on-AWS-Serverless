@@ -11,6 +11,7 @@ pre: ""
 ### Thông tin sinh viên
 
 <img src="/images/avatar.jpg" alt="Ảnh hồ sơ" class="inline" width="180">
+
 &emsp; **Họ tên:** Lê Đức Gia Bảo
 
 &emsp; **Mã số sinh viên:** SE203495
