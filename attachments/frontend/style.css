@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 15px/1.4 system-ui, sans-serif; color: #17202a; }
+#map { position: absolute; inset: 0; }
+[hidden] { display: none !important; }
+
+header {
+  position: absolute; top: 12px; left: 12px; padding: 8px 14px;
+  background: #fff; border-radius: 10px; box-shadow: 0 2px 10px #0003;
+}
+h1 { margin: 0; font-size: 17px; }
+h2 { margin: 0; font-size: 17px; }
+#count { font-size: 13px; color: #566573; }
+
+button {
+  padding: 9px 14px; border: 1px solid #c3ccd5; border-radius: 8px;
+  background: #fff; font: inherit; cursor: pointer;
+}
+button:disabled { opacity: .5; cursor: wait; }
+button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; font-weight: 600; }
+
+.fab { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); box-shadow: 0 3px 12px #0005; }
+
+#panel {
+  position: absolute; z-index: 5; top: 12px; right: 12px; width: 330px;
+  max-height: calc(100% - 24px); overflow: auto; padding: 14px;
+  background: #fff; border-radius: 12px; box-shadow: 0 4px 20px #0004;
+}
+.panel-head { display: flex; justify-content: space-between; align-items: center; }
+form { display: flex; flex-direction: column; gap: 6px; }
+label { margin-top: 6px; font-weight: 600; font-size: 13px; }
+select, textarea, input { width: 100%; font: inherit; padding: 7px; border: 1px solid #c3ccd5; border-radius: 8px; }
+#preview { width: 100%; border-radius: 8px; }
+#location { margin: 0; font-size: 13px; color: #566573; }
+#submit { margin-top: 10px; }
+
+#toast {
+  position: absolute; z-index: 10; left: 50%; bottom: 90px; transform: translateX(-50%);
+  width: max-content; max-width: 90%; padding: 10px 16px;
+  background: #17202a; color: #fff; border-radius: 8px;
+}
+
+.marker {
+  width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 3px solid #fff;
+  box-shadow: 0 2px 8px #0006; font-size: 17px;
+}
+.popup { width: 220px; }
+.popup img { width: 100%; max-height: 160px; object-fit: cover; border-radius: 6px; }
+.popup p { margin: 6px 0; overflow-wrap: anywhere; }
+.popup small { color: #566573; }
+.popup .votes { display: flex; gap: 6px; margin-top: 8px; }
+.popup .votes button { flex: 1; padding: 6px; font-size: 13px; }
+
+@media (max-width: 600px) {
+  #panel { top: auto; bottom: 0; right: 0; left: 0; width: 100%; max-height: 70%; border-radius: 12px 12px 0 0; }
+}

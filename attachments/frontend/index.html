@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bản đồ sự cố</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <header>
+    <h1>Bản đồ sự cố</h1>
+    <span id="count" aria-live="polite"></span>
+  </header>
+
+  <button id="openReport" class="primary fab" type="button">+ Báo cáo sự cố</button>
+
+  <section id="panel" hidden aria-labelledby="panelTitle">
+    <div class="panel-head">
+      <h2 id="panelTitle">Báo cáo sự cố</h2>
+      <button id="closeReport" type="button" aria-label="Đóng">✕</button>
+    </div>
+    <form id="reportForm">
+      <label for="type">Loại sự cố</label>
+      <select id="type" required></select>
+
+      <label for="description">Mô tả (không bắt buộc)</label>
+      <textarea id="description" maxlength="500" rows="2"></textarea>
+
+      <label for="photo">Ảnh hiện trường</label>
+      <input id="photo" type="file" accept="image/*" capture="environment" required>
+      <canvas id="preview" hidden></canvas>
+
+      <label>Vị trí</label>
+      <p id="location">Chưa chọn. Bấm nút GPS hoặc chạm vào bản đồ.</p>
+      <button id="useGps" type="button">Lấy vị trí GPS</button>
+
+      <button id="submit" class="primary" type="submit">Gửi báo cáo</button>
+    </form>
+  </section>
+
+  <div id="toast" role="status" hidden></div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
